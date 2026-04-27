@@ -55,7 +55,7 @@ python -m venv venv
 
 **Windows:**
 ```bash
-venv\Scripts\Activate.ps1
+.\venv\Scripts\activate
 ```
 
 **Linux/Mac:**
