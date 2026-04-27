@@ -179,23 +179,7 @@ python q4_scheduler.py
 - **sqlalchemy**: ORM pour la base de données
 - **psycopg2-binary**: Driver PostgreSQL
 - **python-dotenv**: Gestion des variables d'environnement
-
----
-
-## 🔐 Sécurité
-
-⚠️ **Important**: Ne jamais commiter le fichier `.env` contenant les secrets!
-
-Ajouter au `.gitignore`:
-```
-.env
-*.csv
-__pycache__/
-venv/
-.DS_Store
-```
-
-Le fichier `.env.example` doit être commité pour servir de modèle aux autres développeurs.
+  
 
 ---
 
@@ -207,11 +191,6 @@ Le fichier `.env.example` doit être commité pour servir de modèle aux autres 
 
 ---
 
-## 👤 Auteur
-
-Projet de fin d'études - 2026
-
----
 
 ## 📄 Licence
 
